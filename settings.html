@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Настройки — Аватар</title>
+  <meta name="description" content="Настройки: тема оформления и управление сохранёнными данными.">
+  <link rel="stylesheet" href="css/01-settings.css">
+  <link rel="stylesheet" href="css/02-generic.css">
+  <link rel="stylesheet" href="css/03-elements.css">
+  <link rel="stylesheet" href="css/04-objects.css">
+  <link rel="stylesheet" href="css/05-components.css">
+  <link rel="stylesheet" href="css/06-utilities.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('avatar.theme');
+        if (theme === 'dark' || theme === 'light') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html">Аватар</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="visually-hidden">Меню</span>
+      </button>
+      <nav class="nav" id="main-nav">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="editor.html">Редактор</a></li>
+          <li><a class="nav__link" href="gallery.html">Галерея</a></li>
+          <li><a class="nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="nav__link" href="settings.html">Настройки</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" title="Переключить тему">
+        <span class="theme-toggle__icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Переключить светлую и тёмную тему</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page">
+    <h1>Настройки</h1>
+
+    <div class="settings mt-lg">
+      <section class="panel">
+        <h2 class="panel__title">Оформление</h2>
+        <div class="chips mt-sm">
+          <button class="chip" type="button" data-theme-value="light">Светлая</button>
+          <button class="chip" type="button" data-theme-value="dark">Тёмная</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel__title">Данные</h2>
+        <p class="text-soft">Сохранённых аватаров: <strong id="avatar-count">0</strong></p>
+        <div class="chips mt-sm">
+          <button class="btn btn--small" type="button" id="clear-draft">Сбросить черновик</button>
+          <button class="btn btn--small btn--danger" type="button" id="clear-avatars">Удалить все аватары</button>
+        </div>
+        <p class="message" id="settings-message" role="status"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <span>Аватар — учебный проект, курсовая работа</span>
+      <span>РТУ МИРЭА, кафедра ИиППО</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+{
+  "genders": [
+    { "id": "girl", "name": "Девочка" },
+    { "id": "boy", "name": "Мальчик" }
+  ],
+  "skins": [
+    { "id": "light", "name": "Светлая", "main": "#f6d6b8", "dark": "#e0b995" },
+    { "id": "pale", "name": "Бледная", "main": "#fbe6d8", "dark": "#e8cbb8" },
+    { "id": "tan", "name": "Загорелая", "main": "#e0ab7c", "dark": "#c08a5c" },
+    { "id": "dark", "name": "Тёмная", "main": "#8a5a3b", "dark": "#6b422a" },
+    { "id": "lilac", "name": "Сиреневый", "main": "#c9b8e0", "dark": "#a898c4" }
+  ],
+  "hairColors": [
+    { "id": "brown", "name": "Каштановый", "main": "#6b4a32", "dark": "#4f3524" },
+    { "id": "black", "name": "Чёрный", "main": "#332e36", "dark": "#1d1922" },
+    { "id": "blond", "name": "Светлый", "main": "#e8c26a", "dark": "#c9a24c" },
+    { "id": "ginger", "name": "Рыжий", "main": "#c96a3a", "dark": "#a2502a" },
+    { "id": "blue", "name": "Синий", "main": "#4a6fa8", "dark": "#35527f" },
+    { "id": "pink", "name": "Розовый", "main": "#d97fa8", "dark": "#b55f86" }
+  ],
+  "eyeColors": [
+    { "id": "green", "name": "Зелёные", "main": "#4f8a4a" },
+    { "id": "blue", "name": "Голубые", "main": "#3f7fbf" },
+    { "id": "brown", "name": "Карие", "main": "#6b4a2f" },
+    { "id": "gray", "name": "Серые", "main": "#8a8f96" },
+    { "id": "amber", "name": "Янтарные", "main": "#d39a3a" },
+    { "id": "violet", "name": "Сиреневые", "main": "#7d5aa8" }
+  ],
+  "clothesColors": [
+    { "id": "coral", "name": "Коралловый", "main": "#ef6f4a", "dark": "#c9532f" },
+    { "id": "teal", "name": "Бирюзовый", "main": "#2e9e94", "dark": "#1f746c" },
+    { "id": "blue", "name": "Синий", "main": "#4a6fa8", "dark": "#35527f" },
+    { "id": "yellow", "name": "Жёлтый", "main": "#f2c14e", "dark": "#c99a2c" },
+    { "id": "green", "name": "Зелёный", "main": "#6aa84f", "dark": "#4b8035" },
+    { "id": "purple", "name": "Сиреневый", "main": "#8b6bb5", "dark": "#6a4f8f" }
+  ],
+  "hairstyles": [
+    {
+      "id": "short",
+      "name": "Короткая",
+      "back": [],
+      "front": [
+        [46, 18, 108, 30, "hair"],
+        [44, 46, 14, 26, "hair"],
+        [142, 46, 14, 26, "hair"],
+        [54, 44, 38, 16, "hair"],
+        [96, 44, 26, 12, "hairDark"],
+        [126, 44, 22, 16, "hair"]
+      ]
+    },
+    {
+      "id": "bob",
+      "name": "Каре",
+      "back": [],
+      "front": [
+        [46, 18, 108, 30, "hair"],
+        [42, 46, 16, 62, "hair"],
+        [142, 46, 16, 62, "hair"],
+        [54, 44, 36, 18, "hair"],
+        [94, 44, 30, 12, "hairDark"],
+        [128, 44, 20, 18, "hair"]
+      ]
+    },
+    {
+      "id": "long",
+      "name": "Длинная",
+      "back": [
+        [36, 34, 22, 150, "hair"],
+        [142, 34, 22, 150, "hair"]
+      ],
+      "front": [
+        [46, 18, 108, 30, "hair"],
+        [42, 46, 18, 44, "hair"],
+        [140, 46, 18, 44, "hair"],
+        [54, 44, 40, 16, "hair"],
+        [98, 44, 48, 14, "hairDark"]
+      ]
+    },
+    {
+      "id": "tails",
+      "name": "Два хвоста",
+      "back": [
+        [22, 56, 24, 64, "hair"],
+        [154, 56, 24, 64, "hair"],
+        [18, 110, 18, 20, "hairDark"],
+        [164, 110, 18, 20, "hairDark"]
+      ],
+      "front": [
+        [46, 18, 108, 30, "hair"],
+        [44, 46, 12, 24, "hair"],
+        [144, 46, 12, 24, "hair"],
+        [56, 44, 44, 14, "hair"],
+        [104, 44, 44, 12, "hairDark"]
+      ]
+    },
+    {
+      "id": "curly",
+      "name": "Кудри",
+      "back": [
+        [34, 30, 16, 30, "hair"],
+        [150, 30, 16, 30, "hair"]
+      ],
+      "front": [
+        [46, 16, 108, 34, "hair"],
+        [36, 26, 14, 26, "hair"],
+        [150, 26, 14, 26, "hair"],
+        [42, 52, 14, 18, "hair"],
+        [144, 52, 14, 18, "hair"],
+        [52, 44, 12, 12, "hair"],
+        [66, 42, 12, 12, "hair"],
+        [80, 44, 12, 12, "hair"],
+        [94, 42, 12, 12, "hair"],
+        [108, 44, 12, 12, "hair"],
+        [122, 42, 12, 12, "hair"],
+        [136, 44, 12, 12, "hair"]
+      ]
+    },
+    {
+      "id": "bald",
+      "name": "Без волос",
+      "back": [],
+      "front": []
+    }
+  ],
+  "clothes": [
+    {
+      "id": "tshirt",
+      "name": "Футболка",
+      "parts": [
+        [56, 136, 88, 92, "clothes"],
+        [36, 138, 20, 28, "clothes"],
+        [144, 138, 20, 28, "clothes"],
+        [56, 136, 88, 10, "clothesDark"]
+      ]
+    },
+    {
+      "id": "hoodie",
+      "name": "Худи",
+      "parts": [
+        [36, 138, 20, 70, "clothes"],
+        [144, 138, 20, 70, "clothes"],
+        [56, 136, 88, 92, "clothes"],
+        [80, 132, 40, 10, "clothesDark"],
+        [74, 186, 52, 26, "clothesDark"],
+        [70, 136, 8, 46, "clothesDark"],
+        [122, 136, 8, 46, "clothesDark"]
+      ]
+    },
+    {
+      "id": "overalls",
+      "name": "Комбинезон",
+      "parts": [
+        [56, 136, 88, 56, "clothesDark"],
+        [56, 192, 88, 36, "clothes"],
+        [74, 140, 52, 60, "clothes"],
+        [70, 136, 8, 30, "clothes"],
+        [122, 136, 8, 30, "clothes"]
+      ]
+    },
+    {
+      "id": "dress",
+      "name": "Платье",
+      "parts": [
+        [56, 136, 88, 56, "clothes"],
+        [38, 190, 124, 44, "clothes"],
+        [36, 138, 20, 22, "clothes"],
+        [144, 138, 20, 22, "clothes"],
+        [56, 136, 88, 10, "clothesDark"],
+        [38, 190, 124, 8, "clothesDark"]
+      ]
+    }
+  ],
+  "accessories": [
+    { "id": "none", "name": "Без аксессуара", "parts": [] },
+    {
+      "id": "glasses",
+      "name": "Очки",
+      "main": "#2e2a26",
+      "dark": "#2e2a26",
+      "parts": [
+        [66, 70, 34, 4, "dark"],
+        [66, 96, 34, 4, "dark"],
+        [66, 70, 4, 30, "dark"],
+        [96, 70, 4, 30, "dark"],
+        [104, 70, 34, 4, "dark"],
+        [104, 96, 34, 4, "dark"],
+        [104, 70, 4, 30, "dark"],
+        [134, 70, 4, 30, "dark"],
+        [98, 76, 8, 4, "dark"]
+      ]
+    },
+    {
+      "id": "headphones",
+      "name": "Наушники",
+      "main": "#ef6f4a",
+      "dark": "#c9532f",
+      "parts": [
+        [48, 8, 104, 12, "accent"],
+        [34, 56, 16, 34, "accent"],
+        [150, 56, 16, 34, "accent"],
+        [38, 62, 8, 22, "accentDark"],
+        [154, 62, 8, 22, "accentDark"]
+      ]
+    },
+    {
+      "id": "tattoo",
+      "name": "Тату",
+      "main": "#f2c14e",
+      "dark": "#c99a2c",
+      "parts": [
+        [130, 96, 4, 4, "accent"],
+        [126, 100, 4, 4, "accent"],
+        [130, 100, 4, 4, "accentDark"],
+        [134, 100, 4, 4, "accent"],
+        [130, 104, 4, 4, "accent"],
+        [142, 93, 3, 3, "accent"],
+        [139, 96, 3, 3, "accent"],
+        [142, 96, 3, 3, "accentDark"],
+        [145, 96, 3, 3, "accent"],
+        [142, 99, 3, 3, "accent"]
+      ]
+    }
+  ]
+}

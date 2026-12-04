@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+  --font-head: 'Nunito', 'Segoe UI', Tahoma, sans-serif;
+  --font-body: 'Nunito', 'Segoe UI', Tahoma, sans-serif;
+
+  --bg: #e8f4f2;
+  --bg-alt: #d4eae7;
+  --panel: #ffffff;
+  --ink: #17312f;
+  --ink-soft: #4a6866;
+  --line: #17312f;
+
+  --accent: #1f7a72;
+  --accent-2: #2e9e94;
+  --accent-3: #f2c14e;
+  --accent-hover: #17635c;
+  --on-accent: #ffffff;
+  --danger: #b04419;
+
+  --radius: 14px;
+
+  --avatar-bg: #e6ebe9;
+  --avatar-floor: #e6ebe9;
+}
+
+[data-theme="dark"] {
+  --bg: #142523;
+  --bg-alt: #1c3431;
+  --panel: #21403c;
+  --ink: #e8f4f2;
+  --ink-soft: #9db9b6;
+  --line: #e8f4f2;
+
+  --accent: #4fc7bd;
+  --accent-2: #4fc7bd;
+  --accent-3: #f2c14e;
+  --accent-hover: #7fdcd3;
+  --on-accent: #0d1f1d;
+  --danger: #ff8a63;
+
+  --avatar-bg: #e6ebe9;
+  --avatar-floor: #e6ebe9;
+}

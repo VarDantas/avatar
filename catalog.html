@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог предметов — Аватар</title>
+  <meta name="description" content="Каталог причёсок, одежды, аксессуаров и цветов для аватара.">
+  <link rel="stylesheet" href="css/01-settings.css">
+  <link rel="stylesheet" href="css/02-generic.css">
+  <link rel="stylesheet" href="css/03-elements.css">
+  <link rel="stylesheet" href="css/04-objects.css">
+  <link rel="stylesheet" href="css/05-components.css">
+  <link rel="stylesheet" href="css/06-utilities.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('avatar.theme');
+        if (theme === 'dark' || theme === 'light') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html">Аватар</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="visually-hidden">Меню</span>
+      </button>
+      <nav class="nav" id="main-nav">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="editor.html">Редактор</a></li>
+          <li><a class="nav__link" href="gallery.html">Галерея</a></li>
+          <li><a class="nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="nav__link" href="settings.html">Настройки</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" title="Переключить тему">
+        <span class="theme-toggle__icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Переключить светлую и тёмную тему</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page">
+    <h1>Каталог предметов</h1>
+
+    <div id="catalog" class="mt-lg"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <span>Аватар — учебный проект, курсовая работа</span>
+      <span>РТУ МИРЭА, кафедра ИиППО</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/catalog.js"></script>
+</body>
+</html>
